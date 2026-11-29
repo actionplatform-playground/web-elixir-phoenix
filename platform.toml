@@ -1,0 +1,18 @@
+[project]
+name = "web-elixir-phoenix"
+type = "web"
+stack = "elixir"
+template = "phoenix"
+ci = "github"
+language = "elixir"
+
+[source_host]
+kind = "github"
+repo = "actionplatform-playground/web-elixir-phoenix"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
+
+[gitflow.protection]
+enforce = true
